@@ -11,7 +11,7 @@
     {
       "displayName": "Basic Example",
       "description": "A basic example with some ScriptableObjects to play around with.",
-      "path": "Samples~/Sample"
+      "path": "Samples~/Example/"
     }
   ],
   "author": {
